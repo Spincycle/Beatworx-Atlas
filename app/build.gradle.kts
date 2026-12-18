@@ -7,7 +7,7 @@ android {
     namespace = "com.beatworx.atlas"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.example.launcher"
+        applicationId = "com.beatworx.atlas"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
