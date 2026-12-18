@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.launcher"
+    namespace = "com.beatworx.atlas"
     compileSdk = 35
     defaultConfig {
         applicationId = "com.example.launcher"
