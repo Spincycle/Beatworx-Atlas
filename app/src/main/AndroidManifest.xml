@@ -1,18 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application
-        android:label="Atlas"
-        android:theme="@android:style/Theme.Wallpaper.NoTitleBar">
-        <activity
-            android:name=".HomeActivity"
-            android:exported="true"
-            android:launchMode="singleTask"
-            android:stateNotNeeded="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.HOME" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-    </application>
-</manifest>
+package com.beatworx.atlas
+
+import android.app.Activity
+import android.os.Bundle
+import android.view.Gravity
+import android.widget.TextView
+
+class HomeActivity : Activity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(TextView(this).apply {
+            text = "Atlas is alive"
+            textSize = 28f
+            setTextColor(0xFFFFFFFF.toInt())
+            setBackgroundColor(0xFF1B2A41.toInt())
+            gravity = Gravity.CENTER
+        })
+    }
+}
