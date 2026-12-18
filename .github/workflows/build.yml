@@ -14,6 +14,14 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.9
+          
+      - name: Show project files
+        run: |
+          ls -la
+          echo "=== settings ==="
+          cat settings.gradle* || true
+          echo "=== root build ==="
+          cat build.gradle* || true
       - run: gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
